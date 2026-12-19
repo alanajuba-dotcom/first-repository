@@ -1,1 +1,3 @@
 Hai! Ini merupakan file dan folder pertama  saya di GitHub!
+
+Ini merupakan isi terbaru dari file ini!
